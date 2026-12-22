@@ -1,0 +1,7 @@
+git pull origin main
+git remote add course https://course-gitlab.tuni.fi/git-course/basics-materials.git
+git config pull.rebase false
+git pull course main --allow-unrelated-histories --no-edit
+git checkout dd8c56 -- mergesort.py
+git commit -m "Restore mergesort.py to dd8c56"
+git push origin main
